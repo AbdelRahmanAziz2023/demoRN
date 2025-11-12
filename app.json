@@ -8,9 +8,13 @@
     "scheme": "demorn",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "bundleIdentifier": "com.abdelrahman_aziz23.demoRN"
     },
+
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -19,13 +23,31 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.abdelrahman_aziz23.demoRN",
+      "googleServicesFile": "./android/app/google-services.json"
     },
+
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
+
     "plugins": [
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.abdelrahman_aziz23.demoRN",
+          "enableGooglePay": true
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.270136484667-j3erqr0vohpi0lpshnf32u8ftai45bh4"
+        }
+      ],
+      "expo-notifications",
       "expo-router",
       [
         "expo-splash-screen",
@@ -40,9 +62,17 @@
         }
       ]
     ],
+
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a9ca6b4e-fe09-4d78-b78a-578ad646e6b2"
+      }
     }
   }
 }

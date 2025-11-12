@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "270136484667",
+    "project_id": "demorn-3d958",
+    "storage_bucket": "demorn-3d958.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270136484667:android:a9ba193953abc024d50d1e",
+        "android_client_info": {
+          "package_name": "com.abdelrahman_aziz23.demoRN"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "270136484667-ssm8414l7drmdpgt1gnpuqanaictju1p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.abdelrahman_aziz23.demoRN",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "270136484667-ca752v7evc1mul24p1qo848i7aj32d15.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVz5HBGWvYM2-qHPtaAT0lV8IpSlbWgUo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "270136484667-ca752v7evc1mul24p1qo848i7aj32d15.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "270136484667-j3erqr0vohpi0lpshnf32u8ftai45bh4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.abdelrahman_aziz23.demoRN"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
